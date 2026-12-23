@@ -47,7 +47,7 @@ return{dc,w,ink:I,col:C,box:[Math.min(...xs),Math.min(...ys),Math.max(...xs),Mat
 /*E*/
 const $=id=>document.getElementById(id),c=$('c'),g=c.getContext('2d');
 const say=(t,loading=false)=>{$('noteText').textContent=t;$('spin').classList.toggle('on',!!loading)};
-const busy=(on)=>{['lamp','ok','undo','yes','p','h','flip','save'].forEach(id=>{const el=$(id);if(el)el.disabled=!!on});$('start').classList.toggle('busy',!!on);$('s').disabled=!!on;$('size').disabled=!!on};
+const busy=(on)=>{['lamp','ok','undo','yes','p','h','flip','save'].forEach(id=>{const el=$(id);if(el)el.disabled=!!on});$('file').disabled=!!on;$('start').classList.toggle('busy',!!on);$('s').disabled=!!on;$('size').disabled=!!on};
 let mode='play',K=3,path=[],t=0,paused=false,show=true,back=false,img,glass={x:450,y:400},S=[],fit,taps=0;
 function frameFit(){const b=D.box||[0,0,D.W,D.H],k=680/Math.max(b[2]-b[0],b[3]-b[1]);fit=[k,450-(b[0]+b[2])/2*k,450-(b[1]+b[3])/2*k]}
 const X=x=>fit[1]+x*fit[0],Y=y=>fit[2]+y*fit[0];
