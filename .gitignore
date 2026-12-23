@@ -1,0 +1,4 @@
+.playwright-mcp/
+__pycache__/
+.vercel/
+*.log
